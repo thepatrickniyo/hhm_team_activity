@@ -1,0 +1,5 @@
+State (Activity),Number of Samples,TP,FP,FN,TN,Sensitivity,Specificity,Overall Accuracy
+Standing,119,109,79,10,266,0.916,0.771,0.7716
+Still,118,35,5,83,341,0.2966,0.9855,0.7716
+Jumping,111,110,20,1,333,0.991,0.9433,0.7716
+Walking,116,104,2,12,346,0.8966,0.9943,0.7716
